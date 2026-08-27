@@ -1,0 +1,5 @@
+Flask==3.0.3
+capstone==5.0.1
+numpy==1.26.4
+scikit-learn==1.4.2
+pyelftools==0.31
